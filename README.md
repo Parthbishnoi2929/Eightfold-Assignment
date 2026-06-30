@@ -1,4 +1,4 @@
-# Candidate Profile Transformation Pipeline
+# Implementation
 
 A pipeline that takes candidate data from multiple sources (structured + unstructured), normalizes it, merges it into one canonical profile with provenance and confidence scores, and outputs schema-valid JSON shaped by a runtime config. built in python .
 ## Setup
