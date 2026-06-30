@@ -1,0 +1,31 @@
+Parth Bishnoi
+Software Engineer
+
+Email: parth.bishnoi@example.com
+Alt Email: parthbishnoi290@gmail.com
+Phone: 98765-43210
+GitHub: https://github.com/parthbishnoi
+Portfolio: https://parthbishnoi.dev
+Location: Bengaluru, Karnataka, India
+
+SUMMARY
+Software engineer with experience building data pipelines and full-stack web applications.
+
+SKILLS
+Python, ReactJS, Machine learning, SQL, NodeJS, Docker
+
+EXPERIENCE
+Eightfold AI - Software Engineer Intern
+Jan 2025 - Present
+Worked on candidate profile enrichment pipelines and data normalization.
+
+CodeLabs - Backend Developer Intern
+May 2024 - Nov 2024
+Built REST APIs for an internal tooling platform and improved test coverage.
+
+Freelance - Web Developer
+Sep 2024 - Dec 2024
+Delivered small business websites for local clients.
+
+EDUCATION
+VIT Vellore - B.Tech in Computer Science, 2026

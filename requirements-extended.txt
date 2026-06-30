@@ -1,0 +1,10 @@
+# Optional dependencies for the real-world extended adapters in
+# adapters_real_world.py. Not required for the core assessment pipeline
+# (main.py / pipeline.py / utils.py with --ats / --resume / --recruiter-notes).
+#
+# Install with:
+#   pip install -r requirements.txt -r requirements-extended.txt
+
+pdfplumber==0.11.4   # adapt_resume_pdf
+python-docx==1.1.2   # adapt_resume_docx
+requests==2.32.3     # adapt_linkedin_api, adapt_github_api

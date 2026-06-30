@@ -1,0 +1,444 @@
+{
+  "candidate_id": "33851ad7-2c78-528e-8516-2f90a71bdc05",
+  "full_name": "Parth Bishnoi",
+  "emails": [
+    "parth.bishnoi@example.com",
+    "parthbishnoi290@gmail.com"
+  ],
+  "phones": [
+    "+919876543210"
+  ],
+  "location": {
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "country": "India"
+  },
+  "links": {
+    "linkedin": "https://linkedin.com/in/parthbishnoi",
+    "github": "https://github.com/parthbishnoi",
+    "portfolio": "https://parthbishnoi.dev",
+    "other": []
+  },
+  "headline": "Software Engineer Intern",
+  "years_experience": 1.5,
+  "skills": [
+    {
+      "name": "Docker",
+      "confidence": 0.525,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "confidence": 0.95,
+      "sources": [
+        "ats_json",
+        "recruiter_notes",
+        "resume"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "confidence": 0.95,
+      "sources": [
+        "ats_json",
+        "resume"
+      ]
+    },
+    {
+      "name": "Python",
+      "confidence": 0.95,
+      "sources": [
+        "ats_json",
+        "recruiter_notes",
+        "resume"
+      ]
+    },
+    {
+      "name": "React",
+      "confidence": 0.95,
+      "sources": [
+        "ats_json",
+        "recruiter_notes",
+        "resume"
+      ]
+    },
+    {
+      "name": "SQL",
+      "confidence": 0.95,
+      "sources": [
+        "ats_json",
+        "resume"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Eightfold AI",
+      "title": "Software Engineer Intern",
+      "start": "2025-01-15",
+      "end": "present",
+      "summary": "Worked on candidate profile enrichment pipelines.",
+      "overlapping": false
+    },
+    {
+      "company": "CodeLabs",
+      "title": "Backend Developer Intern",
+      "start": "2024-05-01",
+      "end": "2024-12-20",
+      "summary": "Built REST APIs for an internal tooling platform.",
+      "overlapping": true
+    },
+    {
+      "company": "Freelance",
+      "title": "Web Developer",
+      "start": "2024-09",
+      "end": "2024-12",
+      "summary": "Delivered small business websites for local clients.",
+      "overlapping": true
+    }
+  ],
+  "education": [
+    {
+      "institution": "VIT Vellore",
+      "degree": "B.Tech",
+      "field": "Computer Science",
+      "end_year": 2026
+    }
+  ],
+  "provenance": [
+    {
+      "field": "emails",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "parth.bishnoi@example.com"
+    },
+    {
+      "field": "emails",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.525,
+      "raw": "parth.bishnoi@example.com",
+      "note": "duplicate_confirmed"
+    },
+    {
+      "field": "emails",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.525,
+      "raw": "parthbishnoi290@gmail.com"
+    },
+    {
+      "field": "emails",
+      "source": "recruiter_notes",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "parthbishnoi290@gmail.com",
+      "note": "duplicate_confirmed"
+    },
+    {
+      "field": "phones",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "+91 98765 43210"
+    },
+    {
+      "field": "phones",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.525,
+      "raw": "98765-43210",
+      "note": "duplicate_confirmed"
+    },
+    {
+      "field": "phones",
+      "source": "recruiter_notes",
+      "method": "regex_extraction",
+      "confidence": 0.0,
+      "raw": "98-XXX-INVALID",
+      "note": "discarded_unparseable"
+    },
+    {
+      "field": "skills",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "Python"
+    },
+    {
+      "field": "skills",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "react.js"
+    },
+    {
+      "field": "skills",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "Machine Learning"
+    },
+    {
+      "field": "skills",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "SQL"
+    },
+    {
+      "field": "skills",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "Node JS"
+    },
+    {
+      "field": "skills",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.577,
+      "raw": "Python"
+    },
+    {
+      "field": "skills",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.577,
+      "raw": "ReactJS"
+    },
+    {
+      "field": "skills",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.577,
+      "raw": "Machine learning"
+    },
+    {
+      "field": "skills",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.577,
+      "raw": "SQL"
+    },
+    {
+      "field": "skills",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.577,
+      "raw": "NodeJS"
+    },
+    {
+      "field": "skills",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.525,
+      "raw": "Docker"
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_notes",
+      "method": "regex_extraction",
+      "confidence": 0.413,
+      "raw": "Python"
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_notes",
+      "method": "regex_extraction",
+      "confidence": 0.413,
+      "raw": "react JS"
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_notes",
+      "method": "regex_extraction",
+      "confidence": 0.413,
+      "raw": "ML"
+    },
+    {
+      "field": "experience",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "Eightfold AI / Software Engineer Intern"
+    },
+    {
+      "field": "experience",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "CodeLabs / Backend Developer Intern"
+    },
+    {
+      "field": "experience",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.525,
+      "raw": "Eightfold AI / Software Engineer Intern",
+      "note": "duplicate_confirmed"
+    },
+    {
+      "field": "experience",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.525,
+      "raw": "CodeLabs / Backend Developer Intern",
+      "note": "duplicate_confirmed"
+    },
+    {
+      "field": "experience",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.525,
+      "raw": "Freelance / Web Developer"
+    },
+    {
+      "field": "education",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "VIT Vellore"
+    },
+    {
+      "field": "full_name",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "Parth Bishnoi",
+      "note": "winner"
+    },
+    {
+      "field": "full_name",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.263,
+      "raw": "Parth Bishnoi",
+      "note": "alternate"
+    },
+    {
+      "field": "headline",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "Software Engineer Intern",
+      "note": "winner"
+    },
+    {
+      "field": "headline",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.263,
+      "raw": "Software engineer with experience building data pipelines and full-stack web applications.",
+      "note": "alternate"
+    },
+    {
+      "field": "years_experience",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": 1.5,
+      "note": "winner"
+    },
+    {
+      "field": "years_experience",
+      "source": "recruiter_notes",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": 1.5,
+      "note": "alternate"
+    },
+    {
+      "field": "location.city",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "Bengaluru",
+      "note": "winner"
+    },
+    {
+      "field": "location.city",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.263,
+      "raw": "Bengaluru",
+      "note": "alternate"
+    },
+    {
+      "field": "location.region",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "Karnataka",
+      "note": "winner"
+    },
+    {
+      "field": "location.region",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.263,
+      "raw": "Karnataka",
+      "note": "alternate"
+    },
+    {
+      "field": "location.country",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "India",
+      "note": "winner"
+    },
+    {
+      "field": "location.country",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.263,
+      "raw": "India",
+      "note": "alternate"
+    },
+    {
+      "field": "location.country",
+      "source": "recruiter_notes",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "India",
+      "note": "alternate"
+    },
+    {
+      "field": "links.linkedin",
+      "source": "ats_json",
+      "method": "structured_field",
+      "confidence": 0.95,
+      "raw": "https://linkedin.com/in/parthbishnoi",
+      "note": "winner"
+    },
+    {
+      "field": "links.linkedin",
+      "source": "recruiter_notes",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "https://linkedin.com/in/parthbishnoi",
+      "note": "alternate"
+    },
+    {
+      "field": "links.github",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.525,
+      "raw": "https://github.com/parthbishnoi",
+      "note": "winner"
+    },
+    {
+      "field": "links.portfolio",
+      "source": "resume",
+      "method": "regex_extraction",
+      "confidence": 0.525,
+      "raw": "https://parthbishnoi.dev",
+      "note": "winner"
+    }
+  ],
+  "overall_confidence": 0.725
+}

@@ -1,0 +1,24 @@
+{
+  "id": "33851ad7-2c78-528e-8516-2f90a71bdc05",
+  "name": "Parth Bishnoi",
+  "contact_emails": [
+    "parth.bishnoi@example.com",
+    "parthbishnoi290@gmail.com"
+  ],
+  "contact_phones": [
+    "+919876543210"
+  ],
+  "city": "Bengaluru",
+  "country": "India",
+  "title": "Software Engineer Intern",
+  "experience_years": 1.5,
+  "top_skills": [
+    "Docker",
+    "Machine Learning",
+    "Node.js",
+    "Python",
+    "React",
+    "SQL"
+  ],
+  "linkedin": "https://linkedin.com/in/parthbishnoi"
+}

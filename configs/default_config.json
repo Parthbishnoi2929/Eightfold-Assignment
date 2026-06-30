@@ -1,0 +1,21 @@
+{
+  "name": "default",
+  "description": "Pass-through projection exposing the full canonical schema unchanged.",
+  "fields": [
+    {"from": "candidate_id", "to": "candidate_id"},
+    {"from": "full_name", "to": "full_name"},
+    {"from": "emails", "to": "emails"},
+    {"from": "phones", "to": "phones"},
+    {"from": "location", "to": "location"},
+    {"from": "links", "to": "links"},
+    {"from": "headline", "to": "headline"},
+    {"from": "years_experience", "to": "years_experience"},
+    {"from": "skills", "to": "skills"},
+    {"from": "experience", "to": "experience"},
+    {"from": "education", "to": "education"},
+    {"from": "overall_confidence", "to": "overall_confidence"}
+  ],
+  "include_provenance": true,
+  "include_confidence": true,
+  "on_missing": "null"
+}

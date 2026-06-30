@@ -1,0 +1,422 @@
+{
+  "candidate_id": "33851ad7-2c78-528e-8516-2f90a71bdc05",
+  "full_name": "Parth Bishnoi",
+  "emails": [
+    "parth.bishnoi@example.com",
+    "parthbishnoi290@gmail.com"
+  ],
+  "phones": [
+    "+919876543210"
+  ],
+  "location": {
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "country": "India"
+  },
+  "links": {
+    "linkedin": "linkedin.com/in/parthbishnoi",
+    "github": "https://github.com/parthbishnoi",
+    "portfolio": "https://parthbishnoi.dev",
+    "other": []
+  },
+  "headline": "Software Engineer Intern",
+  "years_experience": 1.5,
+  "skills": [
+    {
+      "name": "Docker",
+      "confidence": 0.413,
+      "sources": [
+        "resume_docx",
+        "resume_pdf"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "confidence": 0.99,
+      "sources": [
+        "recruiter_csv",
+        "resume_docx",
+        "resume_pdf"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "confidence": 0.413,
+      "sources": [
+        "resume_docx",
+        "resume_pdf"
+      ]
+    },
+    {
+      "name": "Python",
+      "confidence": 0.99,
+      "sources": [
+        "recruiter_csv",
+        "resume_docx",
+        "resume_pdf"
+      ]
+    },
+    {
+      "name": "React",
+      "confidence": 0.99,
+      "sources": [
+        "recruiter_csv",
+        "resume_docx",
+        "resume_pdf"
+      ]
+    },
+    {
+      "name": "SQL",
+      "confidence": 0.99,
+      "sources": [
+        "recruiter_csv",
+        "resume_docx",
+        "resume_pdf"
+      ]
+    }
+  ],
+  "experience": [],
+  "education": [
+    {
+      "institution": "VIT Vellore",
+      "degree": "B.Tech",
+      "field": "Computer Science",
+      "end_year": 2026
+    }
+  ],
+  "overall_confidence": 0.593,
+  "provenance": [
+    {
+      "field": "emails",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "parth.bishnoi@example.com"
+    },
+    {
+      "field": "emails",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "parthbishnoi290@gmail.com"
+    },
+    {
+      "field": "emails",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "parth.bishnoi@example.com",
+      "note": "duplicate_confirmed"
+    },
+    {
+      "field": "emails",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "parthbishnoi290@gmail.com",
+      "note": "duplicate_confirmed"
+    },
+    {
+      "field": "emails",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.9,
+      "raw": "parth.bishnoi@example.com",
+      "note": "duplicate_confirmed"
+    },
+    {
+      "field": "phones",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "98765-43210"
+    },
+    {
+      "field": "phones",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "98765-43210",
+      "note": "duplicate_confirmed"
+    },
+    {
+      "field": "phones",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.9,
+      "raw": "+91 98765 43210",
+      "note": "duplicate_confirmed"
+    },
+    {
+      "field": "skills",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "Python"
+    },
+    {
+      "field": "skills",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "ReactJS"
+    },
+    {
+      "field": "skills",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "Machine learning"
+    },
+    {
+      "field": "skills",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "SQL"
+    },
+    {
+      "field": "skills",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "NodeJS"
+    },
+    {
+      "field": "skills",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "Docker"
+    },
+    {
+      "field": "skills",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.413,
+      "raw": "Python"
+    },
+    {
+      "field": "skills",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.413,
+      "raw": "ReactJS"
+    },
+    {
+      "field": "skills",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.413,
+      "raw": "Machine learning"
+    },
+    {
+      "field": "skills",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.413,
+      "raw": "SQL"
+    },
+    {
+      "field": "skills",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.413,
+      "raw": "NodeJS"
+    },
+    {
+      "field": "skills",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.413,
+      "raw": "Docker"
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.99,
+      "raw": "Python"
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.99,
+      "raw": "react.js"
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.99,
+      "raw": "Machine Learning"
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.99,
+      "raw": "SQL"
+    },
+    {
+      "field": "education",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "VIT Vellore"
+    },
+    {
+      "field": "full_name",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.9,
+      "raw": "Parth Bishnoi",
+      "note": "winner"
+    },
+    {
+      "field": "full_name",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "Parth Bishnoi",
+      "note": "alternate"
+    },
+    {
+      "field": "full_name",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "Parth Bishnoi",
+      "note": "alternate"
+    },
+    {
+      "field": "headline",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.9,
+      "raw": "Software Engineer Intern",
+      "note": "winner"
+    },
+    {
+      "field": "years_experience",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.9,
+      "raw": 1.5,
+      "note": "winner"
+    },
+    {
+      "field": "location.city",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.9,
+      "raw": "Bengaluru",
+      "note": "winner"
+    },
+    {
+      "field": "location.city",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "Bengaluru",
+      "note": "alternate"
+    },
+    {
+      "field": "location.city",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "Bengaluru",
+      "note": "alternate"
+    },
+    {
+      "field": "location.region",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.9,
+      "raw": "Karnataka",
+      "note": "winner"
+    },
+    {
+      "field": "location.region",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "Karnataka",
+      "note": "alternate"
+    },
+    {
+      "field": "location.region",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "Karnataka",
+      "note": "alternate"
+    },
+    {
+      "field": "location.country",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.9,
+      "raw": "India",
+      "note": "winner"
+    },
+    {
+      "field": "location.country",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "India",
+      "note": "alternate"
+    },
+    {
+      "field": "location.country",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "India",
+      "note": "alternate"
+    },
+    {
+      "field": "links.linkedin",
+      "source": "recruiter_csv",
+      "method": "structured_field",
+      "confidence": 0.9,
+      "raw": "linkedin.com/in/parthbishnoi",
+      "note": "winner"
+    },
+    {
+      "field": "links.github",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "https://github.com/parthbishnoi",
+      "note": "winner"
+    },
+    {
+      "field": "links.github",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "https://github.com/parthbishnoi",
+      "note": "alternate"
+    },
+    {
+      "field": "links.portfolio",
+      "source": "resume_pdf",
+      "method": "regex_extraction",
+      "confidence": 0.375,
+      "raw": "https://parthbishnoi.dev",
+      "note": "winner"
+    },
+    {
+      "field": "links.portfolio",
+      "source": "resume_docx",
+      "method": "regex_extraction",
+      "confidence": 0.188,
+      "raw": "https://parthbishnoi.dev",
+      "note": "alternate"
+    }
+  ]
+}

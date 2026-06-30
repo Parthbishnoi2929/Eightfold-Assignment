@@ -1,0 +1,38 @@
+{
+  "candidate": {
+    "name": "Parth Bishnoi",
+    "email_address": "parth.bishnoi@example.com",
+    "phone": "+91 98765 43210",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "linkedin_url": "https://linkedin.com/in/parthbishnoi",
+    "current_title": "Software Engineer Intern",
+    "total_experience_years": 1.5,
+    "skill_tags": ["Python", "react.js", "Machine Learning", "SQL", "Node JS"],
+    "work_history": [
+      {
+        "employer": "Eightfold AI",
+        "job_title": "Software Engineer Intern",
+        "start_date": "2025-01-15",
+        "end_date": "present",
+        "description": "Worked on candidate profile enrichment pipelines."
+      },
+      {
+        "employer": "CodeLabs",
+        "job_title": "Backend Developer Intern",
+        "start_date": "2024-05-01",
+        "end_date": "2024-12-20",
+        "description": "Built REST APIs for an internal tooling platform."
+      }
+    ],
+    "education_history": [
+      {
+        "school": "VIT Vellore",
+        "degree_name": "B.Tech",
+        "major": "Computer Science",
+        "graduation_year": 2026
+      }
+    ]
+  }
+}

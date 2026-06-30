@@ -1,0 +1,19 @@
+{
+  "name": "search_card",
+  "description": "Minimal recruiter-search card: renamed fields, no provenance/confidence, missing optional fields omitted.",
+  "fields": [
+    {"from": "candidate_id", "to": "id"},
+    {"from": "full_name", "to": "name"},
+    {"from": "emails", "to": "contact_emails"},
+    {"from": "phones", "to": "contact_phones", "normalize": "e164"},
+    {"from": "location.city", "to": "city"},
+    {"from": "location.country", "to": "country"},
+    {"from": "headline", "to": "title"},
+    {"from": "years_experience", "to": "experience_years"},
+    {"from": "skills", "to": "top_skills", "normalize": "skill_names_only"},
+    {"from": "links.linkedin", "to": "linkedin"}
+  ],
+  "include_provenance": false,
+  "include_confidence": false,
+  "on_missing": "omit"
+}
